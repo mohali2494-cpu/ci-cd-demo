@@ -1,0 +1,8 @@
+steps:
+  - uses: actions/checkout@v4
+
+  - name: Print Date
+    run: date
+
+  - name: Print Message
+    run: echo "Pipeline successful"
